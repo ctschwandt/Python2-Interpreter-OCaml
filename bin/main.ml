@@ -1,3 +1,5 @@
+open Interpreter
+
 (* No argument starts the REPL; one filename executes a source file. *)
 let read_file filename =
   let channel = open_in_bin filename in

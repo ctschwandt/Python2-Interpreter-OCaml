@@ -1,4 +1,4 @@
-.PHONY: build run clean utop
+.PHONY: build run clean utop ttt
 
 b build:
 	dune build
@@ -12,3 +12,6 @@ c clean:
 
 u utop:
 	dune utop
+
+ttt: build
+	dune exec ./bin/main.exe -- examples/tic_tac_toe.py
